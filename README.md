@@ -2,6 +2,8 @@
 
 **Project**: Cloud-Edge Simulation Benchmark for LLM Speculative Decoding  
 **Issue**: kubeedge/ianvs#304  
+**Proposal**: https://docs.google.com/document/d/1D3NBbp0qFmI7KiREYAxQ9w6XoG_ac756mRSow6v-MqQ/edit?usp=sharing
+
 
 ## Overview
 
@@ -23,14 +25,14 @@ Found and fixed 4 bugs that block new users:
 
 All bugs documented with reproduction steps, error outputs and a pr fixing the same.
 
+## Links
+
+- GitHub Issue: https://github.com/kubeedge/ianvs/issues/333
+- Pull Request: https://github.com/kubeedge/ianvs/pull/334
+
 ## System Environment
 
 - **OS**: Ubuntu 24.04.3 LTS
 - **Python**: 3.12.3
 - **GPU**: NVIDIA RTX 4050 (6GB)
 - **CUDA**: 13.0
-
-## Links
-
-- GitHub Issue: https://github.com/kubeedge/ianvs/issues/333
-- Pull Request: 
